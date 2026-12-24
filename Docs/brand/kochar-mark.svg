@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 100 300 300" role="img" aria-label="KOCHAR">
+  <title>KOCHAR</title>
+  <defs>
+    <mask id="road" maskUnits="userSpaceOnUse" x="0" y="0" width="480" height="480">
+      <rect width="480" height="480" fill="#fff"/>
+      <path fill="#000" d="M60 158 L96 166 C168 176 258 204 300 262 C313 280 284 293 292 307 C301 322 322 342 350 376 L262 430 L246 402 C226 366 204 336 218 306 C231 283 252 273 248 254 C241 226 190 202 110 190 L60 180 Z"/>
+    </mask>
+  </defs>
+  <circle cx="240" cy="250" r="150" fill="#174C3C" mask="url(#road)"/>
+</svg>

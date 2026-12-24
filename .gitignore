@@ -1,0 +1,16 @@
+
+# Sub-repos and worktrees (each has its own git history)
+# Add every sub-repo and every new worktree folder here: jourl-lan-<repo>-<task>/
+backend-api/
+
+.claude/*
+!.claude/skills/
+.DS_Store
+
+# Sub-repos and worktrees
+customer-app/
+customer-app-*/
+admin-web/
+admin-web-*/
+landing-web/
+landing-web-*/
