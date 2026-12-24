@@ -1,4 +1,4 @@
-# Master plan — KOCHAR (all surfaces)
+# Master plan — CN12 VIP (all surfaces)
 
 Status: v2.1 · 2026-10-29 · written with the `task-planner` skill, updated with the owner's answers.
 
@@ -21,7 +21,7 @@ Launch phase 1: real cross-border bookings (Phnom Penh ↔ Ho Chi Minh City) thr
 | 9 | PWA first, native store releases after the pilot; same Flutter code | Planner |
 | 10 | Admin and driver portal are one React app (driver role in phase 2) | Planner |
 
-## Flow (all new — nothing exists in code yet)
+## Flow
 1. Visitor lands on the **landing site** (SEO) → opens the **PWA** with a prefilled route.
 2. Traveller searches, picks a vehicle, enters pickup/passenger info, acknowledges the border checklist, **requests** the booking (guest). *API: search → quote → create booking.*
 3. System holds capacity, emails the customer, alerts ops (Telegram + admin inbox).

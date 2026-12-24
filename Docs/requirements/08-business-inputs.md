@@ -6,7 +6,7 @@ Status: draft v1 · 2026-10-29. Only the business can answer these. Each has a r
 
 | # | Question | Recommended default | Answer |
 |---|---|---|---|
-| A1 | Product name, domain, brand ownership | Keep "Quiet Journey" until final; buy domain now | **Decided 2026-10-30:** the app/product name is **CN12 VIP**; this replaces KOCHAR (decided 2026-10-29; Khmer name គោចរ no longer used) and "Quiet Journey" stays retired. Contact channels in section F. Rename of docs, brand files and code is not done yet. Domain and trademark checks still open (see D and E) |
+| A1 | Product name, domain, brand ownership | Keep "Quiet Journey" until final; buy domain now | **Decided 2026-10-30:** the app/product name is **CN12 VIP**; this replaces KOCHAR (decided 2026-10-29; Khmer name គោចរ no longer used) and "Quiet Journey" stays retired. Contact channels in section F. Docs use the new name; brand files, the `KC-` booking reference prefix and app code are not renamed yet. Domain and trademark checks still open (see D and E) |
 | A2 | Is the backend a repo we own and write (vs. another team's)? | We own it: repo `backend-api`, writable | **Decided 2026-10-29:** ours; the project is brand new |
 | A3 | Launch languages | English, Khmer, Vietnamese | **Decided 2026-10-29:** all three at launch, built multi-language from the start. Needs native review of Khmer and Vietnamese text (see D) |
 | A4 | Phase 1 payment model | Request → manual confirmation → pay by bank transfer/KHQR/driver; no card | |

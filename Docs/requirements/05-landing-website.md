@@ -1,6 +1,6 @@
 # Landing website — requirements
 
-Status: draft v1 · 2026-10-29. Public front door: explains who we are, builds trust, ranks in search, sends visitors into the booking PWA, and lets drivers apply. **No Figma design yet**; it should reuse the KOCHAR tokens/photography. A design task is required first.
+Status: draft v1 · 2026-10-29. Public front door: explains who we are, builds trust, ranks in search, sends visitors into the booking PWA, and lets drivers apply. **No Figma design yet**; it should reuse the product tokens/photography. A design task is required first.
 
 ## Goals
 1. Search visibility for route intent ("Phnom Penh to Ho Chi Minh City by car/bus/private taxi").

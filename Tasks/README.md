@@ -21,7 +21,7 @@ One file per task, moved between folders as it progresses. The folder is the sta
 - The repo's main folder is the **final** checkout. Never delete it.
 - One task = one worktree = one branch, as a sibling folder: `jourl-lan/<repo>-<short-name>/`, branch `feat/<short-name>`.
 - When merged: delete the worktree (`git worktree remove <path>`), delete the branch, move the task file to `5-done/`. Uncommitted work is never removed without asking.
-- The root repo (local only, no remote) tracks `Tasks/`, `Docs/`, `CLAUDE.md`, `AGENTS.md`, `CHANGELOG.md`. Add each new worktree folder to the root `.gitignore`, and commit at the end of a session or when a task changes stage.
+- The root repo (`vannseavlong/jourl-lan`) tracks `Tasks/`, `Docs/`, `CLAUDE.md`, `AGENTS.md`, `CHANGELOG.md`. Add each new worktree folder to the root `.gitignore`, and commit at the end of a session or when a task changes stage.
 - Before starting, list live worktrees: `git -C <repo> worktree list`. Two tasks must not touch the same files; note overlaps in the task file.
 
 ## Changelog (one file at the root: `CHANGELOG.md`)

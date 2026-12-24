@@ -1,6 +1,6 @@
-# KOCHAR brand
+# CN12 VIP brand
 
-Name: **KOCHAR** · Khmer **គោចរ** (decided: [08-business-inputs.md](../requirements/08-business-inputs.md) A1). Single home for logo files and usage. Colours and type: [../architecture/04-frontend.md](../architecture/04-frontend.md).
+Name: **CN12 VIP** (decided: [08-business-inputs.md](../requirements/08-business-inputs.md) A1). The logo files here are still the earlier KOCHAR mark; a CN12 VIP mark has not been made. Single home for logo files and usage. Colours and type: [../architecture/04-frontend.md](../architecture/04-frontend.md).
 
 | File | Use |
 |---|---|
@@ -14,4 +14,4 @@ Rules
 
 Open
 - Print-ready outlined wordmark, app-icon exports (iOS, Android adaptive, favicon, PWA maskable) are made by task `App-rebrand-kochar`.
-- Trademark and domain check for KOCHAR before launch.
+- Trademark and domain check for CN12 VIP before launch.

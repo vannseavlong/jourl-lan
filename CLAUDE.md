@@ -1,9 +1,9 @@
 # CLAUDE.md
 
-KOCHAR (គោចរ): cross-border (Cambodia ↔ Vietnam) car booking. Docs index: `Docs/README.md`. Task plan: `Tasks/_plans/Cross-product-master-plan.md`.
+CN12 VIP: cross-border (Cambodia ↔ Vietnam) car booking. Docs index: `Docs/README.md`. Task plan: `Tasks/_plans/Cross-product-master-plan.md`.
 
 ## Layout
-Root repo (local) holds `Docs/`, `Tasks/`, this file, `AGENTS.md`, `CHANGELOG.md`. Planned sub-repos, each with its own git history and `CLAUDE.md` (not created yet):
+Root repo (`vannseavlong/jourl-lan`) holds `Docs/`, `Tasks/`, this file, `AGENTS.md`, `CHANGELOG.md`. Sub-repos, each with its own git history and `CLAUDE.md` (only `customer-app/` exists so far):
 
 | Folder | What | Task prefix |
 |---|---|---|

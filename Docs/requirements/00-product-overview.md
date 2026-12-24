@@ -5,7 +5,7 @@ Status: draft v1 · 2026-10-29 · items marked **[Confirm]** need a business ans
 ## What we are building
 A cross-border car transportation booking product for **Cambodia ↔ Vietnam** (routes from all 25 Cambodian cities and provinces; see [08-business-inputs.md](08-business-inputs.md) B1 and F). Travellers book a private car/SUV or a shared shuttle in a few taps on their phone. Behind the scenes, the first phase is run by our operations team by hand; the product makes that fast and, later, automates it.
 
-Name: **KOCHAR** (Khmer **គោចរ**), decided 2026-10-29; logo and rules in [../brand/README.md](../brand/README.md). Visual identity: forest green, ivory, amber accents. Domain and trademark are still **[Confirm]**.
+Name: **CN12 VIP** ([08-business-inputs.md](08-business-inputs.md) A1); logo and rules in [../brand/README.md](../brand/README.md). Visual identity: forest green, ivory, amber accents. Domain and trademark are still **[Confirm]**.
 
 ## Goal of phase 1
 **Get real bookings from real customers, and make it friendly enough that they book again.** Everything else (driver portal, online payment, marketing tools, finance depth) is built only when real use shows it is needed. See [07-roadmap-phases.md](07-roadmap-phases.md).

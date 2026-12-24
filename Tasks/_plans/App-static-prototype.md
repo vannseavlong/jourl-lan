@@ -11,7 +11,7 @@ A working Flutter app + PWA (same code) of the whole customer experience in Engl
 - Everything the user sees is the real UI. Replacing fake with API later is a change in one `providers.dart` per feature (no View/ViewModel changes).
 - A **preview-only tools menu** (hidden in production builds) lets reviewers simulate "ops confirmed" or "cancelled" on a trip, to see every status.
 
-## Flow (all new — nothing exists in code)
+## Flow
 Explore → Search Results → Vehicle Details → Pickup & Drop-off → Journey → Passenger → Checklist → Review → Request received (Pending) → My Trips → Trip Details; plus Help, Profile, language switching, empty/loading/error states. Screens, states and rules: [../../Docs/requirements/01-customer-app-pwa.md](../../Docs/requirements/01-customer-app-pwa.md). Figma: file `ctYWBeqyb6VGn0Apr5L0sO`.
 
 ## Decisions (from the docs and your instructions)

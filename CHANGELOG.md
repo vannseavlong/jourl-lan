@@ -2,6 +2,13 @@
 
 Merges to `main` across all projects, newest first. Tags: `[Web]`/`[App]`/`[API]`. Format and rules: `Tasks/README.md`.
 
+## 2026-12-24 · [App] chore(app): iOS CocoaPods integration files
+- Owner: owner
+- Task: none
+- Branch/PR: `main`, commit `65f340e`
+- What changed: added `ios/Podfile.lock` and the CocoaPods references in the Xcode project and workspace.
+- Needs: none
+
 ## 2026-10-30 · [App] feat(app): My Trips and Trip Details with cancel, change request and preview tools
 - Owner: owner (agent: Claude)
 - Task: Tasks/5-done/App-my-trips.md

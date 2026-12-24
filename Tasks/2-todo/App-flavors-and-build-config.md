@@ -17,7 +17,7 @@ Three environments (dev, preview, prod) that can be installed side by side and a
 - Architecture: `Docs/architecture/06-customer-app-architecture.md` · Plan: `Tasks/_plans/App-static-prototype.md`
 
 ## Done when
-- [ ] Android `productFlavors` dev / preview / prod: own application id suffix, app label ("KOCHAR Dev" …), launcher icon badge, signing config placeholders (no keys in the repo)
+- [ ] Android `productFlavors` dev / preview / prod: own application id suffix, app label ("CN12 VIP Dev" …), launcher icon badge, signing config placeholders (no keys in the repo)
 - [ ] iOS schemes + `xcconfig` per flavor: own bundle id, display name, icon, build settings; verified with `flutter build ios --flavor` (no-codesign)
 - [ ] Public per-environment values in `config/dev.json`, `config/preview.json`, `config/prod.json` used via `--dart-define-from-file`; web builds use the same files; no secrets in them
 - [ ] `AppConfig` reads the new values (environment, data source, API base URL, analytics/monitoring ids as public keys); a visible environment banner in non-prod builds
